@@ -6,6 +6,10 @@ import CommonLayout from 'layout/CommonLayout';
 import Loadable from 'components/Loadable';
 import MainLayout from "layout/MainLayout";
 import AuthGuard from "utils/route-guard/AuthGuard";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 // render - login
 const AuthLogin = Loadable(lazy(() => import('pages/auth/login')));
